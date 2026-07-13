@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maruthi - Product Details</title>
+  <meta name="title" content="Maruthi - Product Details">
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mr+De+Haviland&family=Roboto:wght@400;500;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body id="top">
+
+  <header class="header" data-header>
+    <div class="container">
+      <div class="input-wrapper">
+        <input type="search" id="searchInput" name="search" placeholder="Search Anything..." class="input-field">
+        <ion-icon name="search-outline" aria-hidden="true"></ion-icon>
+      </div>
+      <a href="index.html" class="logo">Maruthi</a>
+      <div class="header-action">
+        <button class="header-action-btn" id="userBtn" aria-label="user">
+          <ion-icon name="person-outline" aria-hidden="true"></ion-icon>
+        </button>
+        <button class="header-action-btn" id="wishlistBtn" aria-label="favorite list">
+          <ion-icon name="heart-outline" aria-hidden="true"></ion-icon>
+          <span class="btn-badge" id="wishlistBadge">0</span>
+        </button>
+        <button class="header-action-btn" id="cartBtn" aria-label="cart">
+          <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+          <span class="btn-badge" id="cartBadge">0</span>
+        </button>
+        <button class="header-action-btn" aria-label="open menu" data-nav-toggler>
+          <ion-icon name="menu-outline" aria-hidden="true"></ion-icon>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="sidebar" data-navbar>
+    <button class="nav-close-btn" aria-label="close menu" data-nav-toggler>
+      <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+    </button>
+    <div class="wrapper">
+      <ul class="sidebar-list">
+        <li><p class="sidebar-list-title">Language</p></li>
+        <li><a href="#" class="sidebar-link">English</a></li>
+      </ul>
+      <ul class="sidebar-list">
+        <li><p class="sidebar-list-title">Currency</p></li>
+        <li><a href="#" class="sidebar-link">USD - US Dollar</a></li>
+      </ul>
+    </div>
+    <nav class="navbar">
+      <ul class="navbar-list">
+        <li class="navbar-item"><a href="index.html" class="navbar-link" data-nav-link>Home</a></li>
+        <li class="navbar-item"><a href="shop.html" class="navbar-link" data-nav-link>Shop</a></li>
+      </ul>
+    </nav>
+    <address class="address">Maruthi, Chicago, USA 2024</address>
+    <ul class="social-list">
+      <li><a href="#" class="social-link"><ion-icon name="logo-facebook"></ion-icon></a></li>
+      <li><a href="#" class="social-link"><ion-icon name="logo-twitter"></ion-icon></a></li>
+      <li><a href="#" class="social-link"><ion-icon name="logo-tumblr"></ion-icon></a></li>
+    </ul>
+  </div>
+  <div class="overlay" data-overlay data-nav-toggler></div>
+
+  <main>
+    <article>
+      <!-- PRODUCT DETAILS SECTION -->
+      <section class="section product-details" aria-label="product details">
+        <div class="container" id="productDetailsContainer">
+          <div class="empty-state">
+            <ion-icon name="sync-outline" class="spin"></ion-icon>
+            <p>Loading Product...</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- NEWSLETTER -->
+      <section class="section newsletter" aria-label="newsletter">
+        <div class="container">
+          <div class="newsletter-card">
+            <div class="card-content">
+              <h2 class="h2 section-title">Our Newsletter</h2>
+              <p class="section-text">Subscribe our newsletter and get discount 50% off</p>
+            </div>
+            <form action="" class="card-form">
+              <input type="email" name="email_address" placeholder="Your email address" required class="email-field">
+              <button type="submit" class="newsletter-btn" aria-label="subscribe">
+                <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top section">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Maruthi</a>
+          <ul>
+            <li class="footer-list-item">
+              <ion-icon name="location-sharp" aria-hidden="true"></ion-icon>
+              <address class="address">Maruthi, Chicago, USA 2024</address>
+            </li>
+            <li class="footer-list-item">
+              <ion-icon name="call-sharp" aria-hidden="true"></ion-icon>
+              <a href="tel:+1234567890" class="footer-link">+1234567890</a>
+            </li>
+            <li>
+              <ul class="social-list">
+                <li><a href="#" class="social-link"><ion-icon name="logo-facebook"></ion-icon></a></li>
+                <li><a href="#" class="social-link"><ion-icon name="logo-twitter"></ion-icon></a></li>
+                <li><a href="#" class="social-link"><ion-icon name="logo-tumblr"></ion-icon></a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+        <ul class="footer-list">
+          <li><p class="footer-list-title">Help & Information</p></li>
+          <li><a href="#" class="footer-link">Help & Contact Us</a></li>
+          <li><a href="#" class="footer-link">Returns & Refunds</a></li>
+          <li><a href="#" class="footer-link">Online Stores</a></li>
+          <li><a href="#" class="footer-link">Terms & Conditions</a></li>
+        </ul>
+        <ul class="footer-list">
+          <li><p class="footer-list-title">About Us</p></li>
+          <li><a href="#" class="footer-link">About Us</a></li>
+          <li><a href="#" class="footer-link">What We Do</a></li>
+          <li><a href="#" class="footer-link">FAQ Page</a></li>
+          <li><a href="#" class="footer-link">Contact Us</a></li>
+        </ul>
+        <div class="footer-list">
+          <p class="footer-list-title">Newsletter</p>
+          <form action="" class="footer-form">
+            <input type="email" name="email_address" placeholder="Your email address" required class="email-field">
+            <button type="submit" class="footer-form-btn">
+              <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+            </button>
+          </form>
+          <div class="wrapper">
+            <a href="#" class="footer-link">Term & Condition</a>
+            <a href="#" class="footer-link">Policy</a>
+            <a href="#" class="footer-link">Map</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2024 All Rights Reserved by <a href="#" class="copyright-link">Maruthi</a>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#top" class="back-top-btn" aria-label="back to top" data-back-top-btn>
+    <ion-icon name="arrow-up" aria-hidden="true"></ion-icon>
+  </a>
+
+  <!-- =================== CART DRAWER =================== -->
+  <div class="drawer-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-label="Shopping Cart">
+    <div class="drawer-header">
+      <h2 class="drawer-title">Your Cart</h2>
+      <button class="drawer-close-btn" id="cartCloseBtn" aria-label="Close cart">
+        <ion-icon name="close-outline"></ion-icon>
+      </button>
+    </div>
+    <div class="drawer-body" id="cartBody"></div>
+    <div class="drawer-footer" id="cartFooter">
+      <div class="cart-totals">
+        <span>Total:</span>
+        <strong id="cartTotal">$0.00</strong>
+      </div>
+      <button class="btn-primary full-width" id="checkoutBtn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- =================== WISHLIST DRAWER =================== -->
+  <div class="drawer-overlay" id="wishlistOverlay"></div>
+  <aside class="cart-drawer wishlist-drawer" id="wishlistDrawer" role="dialog" aria-label="Wishlist">
+    <div class="drawer-header">
+      <h2 class="drawer-title">Your Wishlist</h2>
+      <button class="drawer-close-btn" id="wishlistCloseBtn" aria-label="Close wishlist">
+        <ion-icon name="close-outline"></ion-icon>
+      </button>
+    </div>
+    <div class="drawer-body" id="wishlistBody"></div>
+  </aside>
+
+  <!-- =================== AUTH MODAL =================== -->
+  <div class="modal-overlay" id="authOverlay"></div>
+  <div class="modal" id="authModal" role="dialog" aria-label="Login / Register">
+    <button class="drawer-close-btn modal-close-btn" id="authCloseBtn" aria-label="Close">
+      <ion-icon name="close-outline"></ion-icon>
+    </button>
+    <div class="auth-tabs">
+      <button class="auth-tab active" data-auth-tab="login">Login</button>
+      <button class="auth-tab" data-auth-tab="register">Register</button>
+    </div>
+    <!-- Login Form -->
+    <form class="auth-form" id="loginForm">
+      <h3 class="auth-form-title">Welcome Back</h3>
+      <div class="form-group">
+        <label for="loginEmail">Email</label>
+        <input type="email" id="loginEmail" placeholder="your@email.com" required>
+      </div>
+      <div class="form-group">
+        <label for="loginPassword">Password</label>
+        <input type="password" id="loginPassword" placeholder="••••••••" required>
+      </div>
+      <button type="submit" class="btn-primary full-width">Login</button>
+      <p class="auth-error" id="loginError"></p>
+    </form>
+    <!-- Register Form -->
+    <form class="auth-form hidden" id="registerForm">
+      <h3 class="auth-form-title">Create Account</h3>
+      <div class="form-group">
+        <label for="regName">Full Name</label>
+        <input type="text" id="regName" placeholder="John Doe" required>
+      </div>
+      <div class="form-group">
+        <label for="regEmail">Email</label>
+        <input type="email" id="regEmail" placeholder="your@email.com" required>
+      </div>
+      <div class="form-group">
+        <label for="regPassword">Password</label>
+        <input type="password" id="regPassword" placeholder="Min 6 characters" required minlength="6">
+      </div>
+      <button type="submit" class="btn-primary full-width">Create Account</button>
+      <p class="auth-error" id="registerError"></p>
+    </form>
+  </div>
+
+  <!-- =================== CHECKOUT MODAL =================== -->
+  <div class="modal-overlay" id="checkoutOverlay"></div>
+  <div class="modal checkout-modal" id="checkoutModal" role="dialog" aria-label="Checkout">
+    <button class="drawer-close-btn modal-close-btn" id="checkoutCloseBtn" aria-label="Close">
+      <ion-icon name="close-outline"></ion-icon>
+    </button>
+    <h3 class="auth-form-title">Checkout</h3>
+    <form id="checkoutForm">
+      <div class="checkout-sections">
+        <div class="checkout-section">
+          <h4>Shipping Details</h4>
+          <div class="form-group">
+            <label for="shipName">Full Name</label>
+            <input type="text" id="shipName" placeholder="John Doe" required>
+          </div>
+          <!-- Added Email Field -->
+          <div class="form-group">
+            <label for="shipEmail">Email Address (for receipt)</label>
+            <input type="email" id="shipEmail" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="shipAddress">Address</label>
+            <input type="text" id="shipAddress" placeholder="123 Main St" required>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="shipCity">City</label>
+              <input type="text" id="shipCity" placeholder="New York" required>
+            </div>
+            <div class="form-group">
+              <label for="shipZip">ZIP Code</label>
+              <input type="text" id="shipZip" placeholder="10001" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="shipPhone">Phone</label>
+            <input type="tel" id="shipPhone" placeholder="+1 234 567 890" required>
+          </div>
+        </div>
+        <div class="checkout-section">
+          <h4>Payment</h4>
+          <div class="form-group">
+            <label for="cardNumber">Card Number</label>
+            <input type="text" id="cardNumber" placeholder="4242 4242 4242 4242" maxlength="19" required>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cardExpiry">Expiry</label>
+              <input type="text" id="cardExpiry" placeholder="MM/YY" maxlength="5" required>
+            </div>
+            <div class="form-group">
+              <label for="cardCvv">CVV</label>
+              <input type="text" id="cardCvv" placeholder="123" maxlength="4" required>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="checkout-summary" id="checkoutSummary"></div>
+      <button type="submit" class="btn-primary full-width" id="placeOrderBtn">Place Order</button>
+      <p class="auth-error" id="checkoutError"></p>
+    </form>
+  </div>
+
+  <!-- =================== ORDER SUCCESS MODAL =================== -->
+  <div class="modal-overlay" id="successOverlay"></div>
+  <div class="modal success-modal" id="successModal" role="dialog">
+    <div class="success-icon">
+      <ion-icon name="checkmark-circle-outline"></ion-icon>
+    </div>
+    <h3>Order Placed!</h3>
+    <p id="successMsg">Your order has been placed successfully.</p>
+    <button class="btn-primary" id="successCloseBtn">Continue Shopping</button>
+  </div>
+
+  <!-- =================== TOAST NOTIFICATION =================== -->
+  <div class="toast" id="toast" role="alert" aria-live="polite"></div>
+
+  <script src="./assets/js/script.js" defer></script>
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+</html>
